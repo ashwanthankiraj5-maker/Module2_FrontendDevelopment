@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Student Portal</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Courses</a></li>
+                <li><a href="#">Profile</a></li>
+                <li><a href="#">Grades</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="hero">
+            <h2>Welcome to the Student Portal</h2>
+
+            <p>
+                Browse your enrolled courses, check grades,
+                and manage your academic progress.
+            </p>
+
+            <button>Explore Courses</button>
+        </section>
+
+        <!-- Controls -->
+        <section class="controls">
+
+            <input
+                type="text"
+                id="search-courses"
+                placeholder="Search courses..."
+            >
+
+            <button id="sort-btn">
+                Sort by Credits
+            </button>
+
+        </section>
+
+        <!-- Courses -->
+        <section id="courses">
+
+            <h2>Available Courses</h2>
+
+            <!-- Loading Message -->
+            <p id="loading-courses">Loading courses...</p>
+
+            <!-- Course Cards Render Here -->
+            <div class="course-grid"></div>
+
+            <!-- Total Credits -->
+            <p id="total-credits"></p>
+
+            <!-- Selected Course -->
+            <div id="selected-course"></div>
+
+        </section>
+
+        <!-- Notifications -->
+        <section id="notifications">
+
+            <h2>Notifications</h2>
+
+            <!-- Loading Spinner/Text -->
+            <div id="spinner">
+                Loading notifications...
+            </div>
+
+            <!-- Notifications Render Here -->
+            <div id="notification-list"></div>
+
+            <!-- Error Message -->
+            <p id="error-message"></p>
+
+            <!-- Retry Button -->
+            <button id="retry-btn" style="display: none;">
+                Retry
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Student Portal</p>
+    </footer>
+
+    <!-- Axios CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+    <!-- ES6 Module -->
+    <script type="module" src="app.js"></script>
+
+</body>
+</html>

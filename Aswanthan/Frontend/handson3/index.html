@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Student Portal</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Courses</a></li>
+                <li><a href="#">Profile</a></li>
+                <li><a href="#">Grades</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main>
+
+        <!-- Hero -->
+        <section id="hero">
+            <h2>Welcome to the Student Portal</h2>
+
+            <p>
+                Browse your enrolled courses, check grades,
+                and manage your academic progress.
+            </p>
+
+            <button>Explore Courses</button>
+        </section>
+
+        <!-- Search -->
+        <section class="controls">
+
+            <input
+                type="text"
+                id="search-courses"
+                placeholder="Search courses..."
+            >
+
+            <button id="sort-btn">
+                Sort by Credits
+            </button>
+
+        </section>
+
+        <!-- Course Section -->
+        <section id="courses">
+
+            <h2>Available Courses</h2>
+
+            <!-- JavaScript will add course cards here -->
+            <div class="course-grid"></div>
+
+            <p id="total-credits"></p>
+
+            <div id="selected-course"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Student Portal</p>
+    </footer>
+
+    <!-- ES6 Module -->
+    <script type="module" src="app.js"></script>
+
+</body>
+</html>
