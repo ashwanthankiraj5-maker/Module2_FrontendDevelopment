@@ -1,0 +1,1 @@
+// Pinia store placeholder for enroll(), unenroll(), totalCredits

@@ -1,0 +1,1 @@
+// Define routes: /, /courses, /courses/:id, /profile

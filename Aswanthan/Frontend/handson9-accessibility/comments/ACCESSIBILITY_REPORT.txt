@@ -1,0 +1,30 @@
+Hands-On 9
+Initial Lighthouse Score: 82 (sample)
+
+Issues Found:
+- Missing alt attributes
+- Missing labels
+- Heading hierarchy
+- Non-semantic buttons
+- Low color contrast
+
+Fixes:
+- Added alt text
+- Added labels
+- Used h1>h2>h3
+- Replaced div with button
+- Added ARIA attributes
+- Keyboard navigation
+- Contrast improved to 4.5:1+
+
+Cross Browser:
+Chrome ✓
+Firefox ✓
+Edge ✓
+
+CSS Feature Checked:
+Flexbox gap
+https://caniuse.com/flexbox-gap
+
+Polyfill:
+css-vars-ponyfill CDN

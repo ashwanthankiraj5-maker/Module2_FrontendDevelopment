@@ -1,0 +1,1 @@
+Hands-On 8 Vue starter structure. Create project with: npm create vue@latest student-portal-vue (Vue Router Yes, Pinia Yes), npm install, npm run dev.

@@ -1,0 +1,1 @@
+<template><div><h3>{{name}}</h3><p>{{code}}</p><p>{{credits}}</p><p>{{grade}}</p></div></template><script setup>defineProps({name:String,code:String,credits:Number,grade:String})</script>
